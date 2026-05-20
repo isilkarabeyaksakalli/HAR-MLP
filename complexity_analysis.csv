@@ -1,0 +1,6 @@
+Model,Parameters,Training_time_s,Inference_ms_per_sample
+Proposed (Residual Att. MLP),7298434,1087.7,0.545
+DistilBERT,66955010,10446.7,3.573
+BERT-base,109483778,20527.4,5.925
+RoBERTa-base,124647170,24542.5,6.05
+XLNet-base,117310466,35672.5,11.29

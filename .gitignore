@@ -1,0 +1,13 @@
+# Large dataset files - download separately (see README for links)
+embold_train.json
+embold_train_extra.json
+embold_test.json
+
+# Claude settings
+.claude/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
