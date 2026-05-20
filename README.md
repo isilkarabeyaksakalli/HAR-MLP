@@ -38,9 +38,9 @@ Issue Text (title + body)
 | Dataset | Size | Source |
 |---------|------|--------|
 | Embold (GitHub Issues) | 407,799 | `embold_train.json`, `embold_test.json` |
-| Siachos JIRA_0 | 814,323 | `bug-or-feature-cloned/datasets/jira_samples_0.csv` |
-| Siachos JIRA_1 | — | `bug-or-feature-cloned/datasets/jira_samples_1.csv` |
-| Siachos JIRA_2 | — | `bug-or-feature-cloned/datasets/jira_samples_2.csv` |
+| JIRA_1 | 814,323 | `bug-or-feature-cloned/datasets/jira_samples_0.csv` |
+| JIRA_2 | — | `bug-or-feature-cloned/datasets/jira_samples_1.csv` |
+| JIRA_3 | — | `bug-or-feature-cloned/datasets/jira_samples_2.csv` |
 
 ### Download Dataset Files
 
@@ -58,22 +58,14 @@ After downloading, place the files in the root directory of this repository.
 
 ### Embold Dataset (GitHub Issues)
 
-| Model | Accuracy | Precision | Recall | F1 |
+| Model | Accuracy (%) | Precision (%) | Recall (%) | F1 (%) |
 |-------|----------|-----------|--------|----|
-| **HAR-MLP (Proposed)** | **85.23%** | **0.8524** | **0.8522** | **0.8523** |
-| DistilBERT (fine-tuned) | 87.25% | 0.8725 | 0.8724 | 0.8724 |
-| BERT-base-uncased | 87.47% | 0.8748 | 0.8748 | 0.8747 |
-| RoBERTa-base | 87.40% | 0.8745 | 0.8737 | 0.8739 |
-| XLNet-base-cased | 87.18% | 0.8718 | 0.8718 | 0.8718 |
+| **HAR-MLP (Proposed)** | **85.41** | **85.42** | **85.39** | **85.40** |
+| DistilBERT (fine-tuned) | 87.25 | 87.25 | 87.24 | 87.24 |
+| BERT-base-uncased | 87.47 | 87.48 | 87.48 | 87.47 |
+| RoBERTa-base | 87.40 | 87.45 | 87.37 | 87.39 |
+| XLNet-base-cased | 87.18 | 87.18 | 87.18 | 87.18 |
 
-### Siachos JIRA_0 Dataset
-
-| Model | Accuracy | F1 |
-|-------|----------|----|
-| **HAR-MLP (Proposed)** | **86.87%** | **0.8661** |
-| GAT (best baseline) | 82.78% | — |
-| FastText | 81.67% | — |
-| MLP | 75.07% | — |
 
 ### Computational Efficiency
 
@@ -92,9 +84,9 @@ HAR-MLP delivers competitive accuracy at **~9× fewer parameters** and **~10× f
 | Notebook | Description |
 |----------|-------------|
 | `ResidualAttentionProposedMLPModel.ipynb` | Main proposed model — Embold dataset |
-| `JIRA0-HAR-MLP.ipynb` | HAR-MLP on Siachos JIRA_0 (814K samples) |
-| `JIRA1-HAR-MLP.ipynb` | HAR-MLP on Siachos JIRA_1 |
-| `JIRA2-HAR-MLP.ipynb` | HAR-MLP on Siachos JIRA_2 |
+| `JIRA0-HAR-MLP.ipynb` | HAR-MLP on JIRA_1 (814K samples) |
+| `JIRA1-HAR-MLP.ipynb` | HAR-MLP on JIRA_2 |
+| `JIRA2-HAR-MLP.ipynb` | HAR-MLP on JIRA_3 |
 | `TransformerBaselines.ipynb` | Comparison: DistilBERT, BERT, RoBERTa, XLNet |
 | `AblationStudy.ipynb` | Feature ablation experiments |
 
@@ -186,9 +178,9 @@ nltk.download('punkt_tab')
 ```
 HAR-MLP/
 ├── ResidualAttentionProposedMLPModel.ipynb   # Main proposed model
-├── JIRA0-HAR-MLP.ipynb                       # JIRA_0 experiment
-├── JIRA1-HAR-MLP.ipynb                       # JIRA_1 experiment
-├── JIRA2-HAR-MLP.ipynb                       # JIRA_2 experiment
+├── JIRA0-HAR-MLP.ipynb                       # JIRA_1 experiment
+├── JIRA1-HAR-MLP.ipynb                       # JIRA_2 experiment
+├── JIRA2-HAR-MLP.ipynb                       # JIRA_3 experiment
 ├── TransformerBaselines.ipynb                # Transformer comparisons
 ├── AblationStudy.ipynb                       # Feature ablation
 ├── embold_train.json                         # Training data (GitHub issues)
